@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>taxAI - AI Tax Advisory Assistant</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Header -->
+<div class="header">
+    <div style="display: flex; align-items: center; gap: 15px;">
+        <img src="taxAI.jpg" alt="taxAI logo" style="width: 50px; height: 50px; background: white; padding: 5px; border-radius: 8px;">
+        <div>
+            <h1>taxAI</h1>
+            <p>AI-Powered Tax Advisory Assistant for taxAI</p>
+        </div>
+    </div>
+</div>
+
+<!-- Main container -->
+<div class="container">
+    <!-- Chat area -->
+    <div class="chat-container">
+        <!-- Messages -->
+        <div class="messages" id="messages">
+            <div class="welcome-message">
+                <h2>Welcome to taxAI!</h2>
+                <p>Your intelligent assistant for German tax regulations, VAT, and corporate tax matters.</p>
+                <p>Ask me anything about tax law, compliance, or regulatory guidance.</p>
+            </div>
+        </div>
+
+        <!-- Input area -->
+        <div class="input-area">
+            <div class="input-container">
+                <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask about tax regulations, VAT, corporate tax..."
+                        autocomplete="off"
+                />
+                <button id="sendButton" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- External JavaScript -->
+<script src="config.js"></script>
+<script src="knowledge-base.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
